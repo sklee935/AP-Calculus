@@ -1,0 +1,22 @@
+AP Calculus AB • L06
+Which rule gives f(2)?
+
+Look for the equality sign. The rule x² + 5 applies at x = 2, so f(2) and the right limit are both 9. From the left, kx + 1 approaches 2k + 1. For continuity, 2k + 1 = 9, so k = 4.
+
+Changing a single point cannot fix a jump.
+
+AP Calculus AB • 06강
+f(2)는 어느 식으로 구할까요?
+
+등호를 먼저 찾아보세요. x = 2에서는 x² + 5를 쓰므로 함숫값과 우극한은 모두 9입니다. 왼쪽에서 kx + 1은 2k + 1에 가까워져요. 연속이려면 2k + 1 = 9이므로 k = 4입니다.
+
+좌우극한이 다르면 한 점만 고쳐도 연속이 되지 않아요.
+
+──────────
+Try card 8 first • 8번 카드를 먼저 풀어보세요
+
+a = 3. At x = 1, the right limit and g(1) are 3. The left limit is a.
+a = 3입니다. x = 1에서 우극한과 g(1)은 3이고 좌극한은 a이므로 두 값이 같아야 합니다.
+
+Logos Crest Math Academy | Suwanee, GA
+#SuwaneeMath #APCalculusAB #Calculus #미적분 #수학공부

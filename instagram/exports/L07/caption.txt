@@ -1,33 +1,21 @@
 AP Calculus AB • L07
-Infinite limits and limits at infinity
+If x tends to infinity, does f(x) have to?
 
-A point going to infinity differs from an input going to infinity.
-For end behavior of a rational function, compare the highest-degree terms.
+Divide (3x² − x)/(2x² + 7) by x² on top and bottom. As x → ∞, the terms 1/x and 7/x² vanish. The denominator tends to 2, so the limit is 3/2. The horizontal asymptote is y = 1.5.
 
-1. Divide numerator and denominator by x².
-2. Lower-order contributions disappear as the input grows.
-3. The graph approaches horizontal height 1.5.
+Try card 8 first. Then check your answer below.
 
-Remember: A vertical asymptote describes behavior near a finite input, not far-away input behavior.
-
-CHECK ANSWER — try card 8 first
-Positive infinity. The denominator approaches zero through positive values on both sides.
++∞. As x → 2 from either side, (x − 2)² approaches 0 through positive values. The line x = 2 is a vertical asymptote.
 
 ──────────
 
 AP Calculus AB • 07강
-무한극한과 무한대극한
+x가 무한대로 가면 함숫값도 무한대로 갈까요?
 
-함숫값이 무한히 커지는 것과 입력이 무한히 커지는 것은 다릅니다.
-유리함수의 먼 곳 거동은 최고차항을 비교해 읽습니다.
+(3x² − x)/(2x² + 7)의 분자와 분모를 x²으로 나눠 보세요. x → ∞일 때 1/x와 7/x²은 0으로 갑니다. 분모는 2에 가까워지므로 극한은 3/2이고 수평점근선은 y = 1.5입니다.
 
-1. 분자와 분모를 x²으로 나눕니다.
-2. 입력이 커지면 낮은 차수의 기여가 사라집니다.
-3. 그래프가 수평 높이 1.5에 가까워집니다.
+8번 카드를 먼저 풀고 아래에서 정답을 확인하세요.
 
-실수 점검: 수직점근선은 한 입력 근처의 거동입니다. 먼 곳의 거동과 구별하세요.
-
-확인 문제 정답 — 8번 카드를 먼저 풀어보세요
-양의 무한대입니다. 양쪽에서 분모가 양수로 0에 가까워집니다.
+양쪽에서 x가 2에 다가갈 때 (x − 2)²은 양수인 채로 0에 가까워져요. 따라서 극한은 +∞이고 수직점근선은 x = 2입니다.
 
 #APCalculusAB #Calculus #미적분 #수학공부

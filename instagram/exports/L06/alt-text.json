@@ -1,42 +1,42 @@
 [
   {
     "card": 1,
-    "en": "Continuity and discontinuity. Continuity requires the nearby value to match the defined value. Math: f(x)=kx+1 (x<2)",
-    "ko": "연속과 불연속. 연속이려면 가까워지는 값과 정해진 값이 일치해야 합니다. 수식: f(x)=kx+1 (x<2)"
+    "en": "Continuity and discontinuity. Which value of k makes the two pieces meet at x = 2? Math: f(x)=kx+1(x<2); f(x)=x^(2)+5(x≥2)",
+    "ko": "연속과 불연속. x = 2에서 두 그래프가 이어지려면 k는 얼마일까요? 수식: f(x)=kx+1(x<2); f(x)=x^(2)+5(x≥2)"
   },
   {
     "card": 2,
-    "en": "Check the conditions. The other branch is x²+5 for x≥2. Match both sides and the point value. Math: f(x)=x^(2)+5(x≥2)",
-    "ko": "먼저 조건을 확인. 다른 조각은 x≥2에서 x²+5입니다. 양쪽 극한과 점의 값을 맞추세요. 수식: f(x)=x^(2)+5(x≥2)"
+    "en": "Which rule gives f(2)? Look for the equality sign. Only the second rule includes 2. Math: x<2vs.x≥2",
+    "ko": "어느 식에 2를 넣을까요? 등호를 찾아보세요. 두 번째 식에만 2가 포함됩니다. 수식: x<2vs.x≥2"
   },
   {
     "card": 3,
-    "en": "Connect the idea. Check that the value exists, the limit exists, and they agree. Math: lim_(x→a)f(x)=f(a)",
-    "ko": "개념을 눈으로 연결. 함숫값, 극한의 존재, 두 값의 일치를 차례로 확인합니다. 수식: lim_(x→a)f(x)=f(a)"
+    "en": "Three values must agree. At x = 2, compare the left limit, the right limit and f(2). Math: lim_(x→2^(−))f(x)=lim_(x→2^(+))f(x)=f(2)",
+    "ko": "세 값이 같아야 해요. x = 2에서 좌극한, 우극한, 함숫값을 비교하세요. 수식: lim_(x→2^(−))f(x)=lim_(x→2^(+))f(x)=f(2)"
   },
   {
     "card": 4,
-    "en": "Step 1  Set it up. The branch containing the point determines its actual value. Math: f(2)=2^(2)+5=9",
-    "ko": "1단계  식을 세우기. 그 점을 포함하는 조각으로 실제 함숫값을 정합니다. 수식: f(2)=2^(2)+5=9"
+    "en": "Start on the right. The polynomial on the right is continuous, so its limit equals f(2). Math: lim_(x→2^(+))f(x)=f(2)=2^(2)+5=9",
+    "ko": "오른쪽부터 살펴보기. 오른쪽 식은 다항식이므로 우극한은 f(2)와 같습니다. 수식: lim_(x→2^(+))f(x)=f(2)=2^(2)+5=9"
   },
   {
     "card": 5,
-    "en": "Step 2  Work carefully. The left limit must equal the right limit and the value 9. Math: 2k+1=9",
-    "ko": "2단계  이유를 따라 계산. 좌극한이 우극한과 함숫값 9에 같아야 합니다. 수식: 2k+1=9"
+    "en": "Match the left limit. The left rule gives the limit as x approaches 2, even though it excludes 2. Math: lim_(x→2^(−))(kx+1)=2k+1; 2k+1=9",
+    "ko": "좌극한 맞추기. 왼쪽 식에 2가 포함되지 않아도 그 식으로 좌극한을 구할 수 있어요. 수식: lim_(x→2^(−))(kx+1)=2k+1; 2k+1=9"
   },
   {
     "card": 6,
-    "en": "Step 3  Interpret. Each polynomial piece is continuous elsewhere, so matching the junction finishes the job. Math: k=4",
-    "ko": "3단계  결과의 의미. 다른 점에서는 각 다항식이 연속이므로 접합점만 맞추면 됩니다. 수식: k=4"
+    "en": "Check the join. With k = 4, both sides approach 9. That is also the value at x = 2. Math: 2k=8⇒k=4; 4·2+1=9",
+    "ko": "두 그래프가 만나는지 확인. k = 4이면 양쪽 모두 9에 가까워지고 함숫값도 9입니다. 수식: 2k=8⇒k=4; 4·2+1=9"
   },
   {
     "card": 7,
-    "en": "Avoid this mistake. Fixing a single point can repair a hole, but not a jump between different limits. Math: value + limit + agreement",
-    "ko": "이 실수는 피하세요. 한 점의 값을 바꿔 구멍은 메울 수 있지만 점프는 없앨 수 없습니다. 수식: value + limit + agreement"
+    "en": "Can one point fix a jump? Try k = 3. The two sides approach 7 and 9. Changing f(2) alone cannot fix this jump. Math: k=3:2(3)+1=7≠9",
+    "ko": "한 점만 고치면 될까요? k = 3이면 좌극한은 7, 우극한은 9입니다. f(2)만 바꿔서는 두 값이 같아지지 않아요. 수식: k=3:2(3)+1=7≠9"
   },
   {
     "card": 8,
-    "en": "Your turn. Choose a so that g is continuous at 1. Math: g(x)=ax (x<1); g(x)=x+2 (x≥1)",
-    "ko": "직접 풀어보세요. 1에서 연속이 되도록 a를 정하세요. 수식: g(x)=ax (x<1); g(x)=x+2 (x≥1)"
+    "en": "Your turn. Find a so that g is continuous at x = 1. Which rule gives g(1)? Math: g(x)=ax (x<1); g(x)=x+2 (x≥1)",
+    "ko": "직접 풀어보세요. x = 1에서 g가 연속이 되도록 a를 구하세요. 어느 식으로 g(1)을 구할까요? 수식: g(x)=ax (x<1); g(x)=x+2 (x≥1)"
   }
 ]

@@ -10,9 +10,17 @@
 - **[Logos Crest Math Academy | Suwanee](https://www.instagram.com/logoscrest.math/)** · [첫 게시물](https://www.instagram.com/p/DfftFgOGyO5/) · [게시 기록](instagram/publishing/README.md) · [로고와 브랜드 원본](branding/logos-crest/README.md)
 - [공통 작업 지침](AGENTS.md) · [Claude Code 안내](CLAUDE.md) · [승인된 계획](docs/PLAN.md)
 
-카드는 1080×1350px이며 모두 영어와 한국어를 함께 제공합니다. 각 강의 폴더에는 `01.png`–`08.png`, 정답·풀이가 포함된 한영 `caption.txt`, 카드별 `alt-text.json`, `preview.jpg`, 편집 가능한 `lesson.html`, 검증용 `manifest.json`이 있습니다. 사용자 요청에 따라 2026-11-08에 L01–L04를 각 8장씩 수동 게시했습니다. 최근 게시물: [L03 표·그래프의 극한](https://www.instagram.com/p/DffwVVDmwZf/) · [L04 인수분해와 켤레식](https://www.instagram.com/p/DffwrPmGwgb/). 전체 편성표는 상대 주차를 유지하며 자동 게시는 설정하지 않았습니다.
+카드는 1080×1350px이며 모두 영어와 한국어를 함께 제공합니다. 각 강의 폴더에는 `01.png`–`08.png`, 정답·풀이가 포함된 한영 `caption.txt`, 카드별 `alt-text.json`, `preview.jpg`, 편집 가능한 `lesson.html`, 검증용 `manifest.json`이 있습니다.
 
-2026-12-18에 **[L05 삼각극한과 조임정리](https://www.instagram.com/p/DhGqIPTm-GM/)**를 Suwanee, Georgia 위치로 게시했습니다. [카드 8장](instagram/exports/L05/preview.jpg) · [한영 캡션](instagram/publishing/L05-caption.txt) · [게시 확인 기록](instagram/publishing/L05-post.json). 다음 미게시 강의는 L06 연속과 불연속입니다.
+**1단원 극한과 연속 8강, 총 64장 게시 완료**
+
+2026-11-08에 L01–L04를, 2026-12-18에 [L05 삼각극한과 조임정리](https://www.instagram.com/p/DhGqIPTm-GM/)와 아래 세 강의를 학원 Instagram에 게시했습니다. 각 강의에 Suwanee, Georgia 위치를 표시했습니다.
+
+- [L06 연속과 불연속](https://www.instagram.com/p/DhGwM6eG0nC/) · [카드 8장](instagram/exports/L06/preview.jpg) · [한영 캡션](instagram/publishing/L06-caption.txt)
+- [L07 무한극한과 무한대극한](https://www.instagram.com/p/DhGwWspmx6H/) · [카드 8장](instagram/exports/L07/preview.jpg) · [한영 캡션](instagram/publishing/L07-caption.txt)
+- [L08 중간값정리](https://www.instagram.com/p/DhGwc_Pm9Ck/) · [카드 8장](instagram/exports/L08/preview.jpg) · [한영 캡션](instagram/publishing/L08-caption.txt)
+
+다음 미게시 강의는 [L09 평균변화율과 순간변화율](instagram/exports/L09/preview.jpg)입니다. 20주 편성표는 상대 주차를 유지하며 자동 게시는 설정하지 않았습니다.
 
 HTML 갤러리는 저장소를 복제한 뒤 `python -m http.server 8000`을 실행하고 `http://localhost:8000/instagram/exports/`에서 열 수 있습니다. GitHub에서는 위 목록의 이미지 링크를 사용하세요.
 

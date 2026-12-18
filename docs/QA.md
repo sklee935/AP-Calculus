@@ -1,6 +1,6 @@
 # Verification record / 검증 기록
 
-2026-11-08. This record distinguishes automated full-course checks from sampled visual inspection.
+Updated 2026-12-18. This record distinguishes automated full-course checks from sampled visual inspection.
 
 ## Full-course automated checks
 
@@ -17,9 +17,15 @@ Commands are in the root README. CI runs the same read-only checks and regenerat
 
 ## Actual visual review
 
-Eight-card contact previews reviewed for **23 lessons**: L01, L02, L03, L04, L05, L07, L08, L12, L16, L18, L27, L29, L35, L38, L43, L48, L50, L52, L53, L54, L57, L58, L60. These span all eight units and include tables, open/closed points, derivative graphs, a slope field, shaded areas and dense formulas.
+Eight-card contact previews reviewed for **24 lessons**: L01, L02, L03, L04, L05, L06, L07, L08, L12, L16, L18, L27, L29, L35, L38, L43, L48, L50, L52, L53, L54, L57, L58, L60. These span all eight units and include tables, open/closed points, derivative graphs, a slope field, shaded areas and dense formulas.
 
 Full-size cards reviewed include L01/01, L01/05, L01/06, L43/07 and L48/03. A 360px-wide mobile-size sheet was inspected for L01/06, L16/05, L26/02, L38/07, L43/07 and L48/03. Long formulas were split into lines and the slope-field axis label was spaced away from its tick labels. Reviewed samples have no visible clipping or missing formulas/glyphs. The other cards receive automated layout checks; this record does not claim individual full-size visual review of all 480 cards.
+
+## Unit 1 publication review on 2026-12-18
+
+We reviewed all three revised contact sheets and the Instagram crop previews for L06–L08. L06 places both rules and their inequalities together, matches the limits at k = 4 and contrasts the jump at k = 3. The check gives a = 3. L07 distinguishes the horizontal asymptote y = 1.5 from the vertical asymptote x = 2 in the check. L08 uses continuity and strict inequalities to prove existence. Its caption uses 1/x to explain why the endpoint signs alone are insufficient.
+
+The editor matched all three captions and 24 bilingual descriptions. We visited all 24 published indices and checked the corresponding alt texts. We visually inspected the live self-checks in all three posts and the graphs on card 3 of L07 and L08. The [publication log](../instagram/publishing/README.md) links each record and the exact text used.
 
 ## Portable textbook conversion smoke check
 
@@ -27,4 +33,4 @@ Full-size cards reviewed include L01/01, L01/05, L01/06, L43/07 and L48/03. A 36
 
 ## Practical limits
 
-Calculations have independent checks and authored explanations have editorial review, but not every prose statement is formally machine-proved. This is a foundational lesson series and does not claim to cover every possible AP problem variant. Review actual student response and adapt pacing as needed. BC lessons, actual posting dates and social publishing are not included.
+Calculations have independent checks and authored explanations have editorial review, but not every prose statement is formally machine-proved. This is a foundational lesson series and does not claim to cover every possible AP problem variant. Review actual student response and adapt pacing as needed. BC lessons and automated scheduling remain outside this release. The publication log records the actual dates of the eight manually published lessons.

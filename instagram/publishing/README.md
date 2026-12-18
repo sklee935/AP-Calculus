@@ -1,6 +1,6 @@
 # Manual publication log / 수동 게시 기록
 
-[@logoscrest.math](https://www.instagram.com/logoscrest.math/) published L01–L04 on 2026-11-08 and L05 on 2026-12-18 (America/New_York).
+[@logoscrest.math](https://www.instagram.com/logoscrest.math/) published L01–L04 on 2026-11-08 and L05–L08 on 2026-12-18 (America/New_York).
 
 | Lesson | Published content | Location | Record |
 |---|---|---|---|
@@ -9,6 +9,9 @@
 | L03 · 표와 그래프의 극한 / Limits from tables and graphs | [Eight-card Instagram carousel](https://www.instagram.com/p/DffwVVDmwZf/) | [Suwanee, Georgia](https://www.instagram.com/explore/locations/229850873/suwanee-georgia/) | [Post manifest](L03-post.json) · [Actual caption](L03-caption.txt) |
 | L04 · 인수분해와 켤레식 / Factoring and conjugates | [Eight-card Instagram carousel](https://www.instagram.com/p/DffwrPmGwgb/) | [Suwanee, Georgia](https://www.instagram.com/explore/locations/229850873/suwanee-georgia/) | [Post manifest](L04-post.json) · [Actual caption](L04-caption.txt) |
 | L05 · 삼각극한과 조임정리 / Trigonometric limits and squeezing | [Eight-card Instagram carousel](https://www.instagram.com/p/DhGqIPTm-GM/) | [Suwanee, Georgia](https://www.instagram.com/explore/locations/229850873/suwanee-georgia/) | [Post manifest](L05-post.json) · [Actual caption](L05-caption.txt) |
+| L06 · 연속과 불연속 / Continuity and discontinuity | [Eight-card Instagram carousel](https://www.instagram.com/p/DhGwM6eG0nC/) | [Suwanee, Georgia](https://www.instagram.com/explore/locations/229850873/suwanee-georgia/) | [Post manifest](L06-post.json) · [Actual caption](L06-caption.txt) · [Alt text](L06-alt-text.json) |
+| L07 · 무한극한과 무한대극한 / Infinite limits and limits at infinity | [Eight-card Instagram carousel](https://www.instagram.com/p/DhGwWspmx6H/) | [Suwanee, Georgia](https://www.instagram.com/explore/locations/229850873/suwanee-georgia/) | [Post manifest](L07-post.json) · [Actual caption](L07-caption.txt) · [Alt text](L07-alt-text.json) |
+| L08 · 중간값정리 / The intermediate value theorem | [Eight-card Instagram carousel](https://www.instagram.com/p/DhGwc_Pm9Ck/) | [Suwanee, Georgia](https://www.instagram.com/explore/locations/229850873/suwanee-georgia/) | [Post manifest](L08-post.json) · [Actual caption](L08-caption.txt) · [Alt text](L08-alt-text.json) |
 
 For **L01**, the original eight PNGs were uploaded in `01.png`–`08.png` order with **4:5** selected and the original filter retained. The branded caption adds the public academy name, city and five topic/location hashtags to the validated bilingual lesson. All eight alt texts came from the lesson export, joined as `English | 한국어` because Instagram's single-line fields remove newlines. The caption, original function restriction `x≠3`, check restriction `x≠4`, and answers 6 and 8 were retained. No Facebook cross-post was enabled.
 
@@ -20,9 +23,13 @@ For **L03 and L04**, each post uses the original eight PNGs in numerical order, 
 
 For **L05**, Instagram confirmed publication of the eight original 4:5 PNGs in order. We checked the 1,151-character caption and all eight bilingual alt texts in the editor. Facebook sharing was disabled for this post only. The profile showed five posts. We verified the live Suwanee city tag, bilingual caption, check answer 3/2 and carousel indices 1–8. Live visual review covered the title, graph and exercise (1/3/8). The graph legend overlaps a curve at the left. The caption includes the inequality −x² ≤ x² sin(1/x) ≤ x² for x≠0 near 0.
 
+For **L06–L08**, each carousel uses the eight exported PNGs in order at 4:5. Both teaching sections precede the prompt to try card 8. Both answers follow the prompt. Caption lengths are 718, 734 and 930 characters respectively. The files `Lxx-alt-text.json` here record the shorter bilingual descriptions actually entered, joined by ` | `. The lesson exports still contain the full descriptions. All 24 published alt texts matched their entries.
+
+Instagram confirmed each post and showed counts of six, seven and eight. Each live carousel reached card 8 and showed the Suwanee city link and bilingual caption. We disabled Facebook sharing for each of these three posts without changing the default. See [the review record](../../docs/QA.md) for the exact visual checks.
+
 ## Continue safely
 
 - `../lessons/Lxx.json` remains the editable teaching-script and answer authority. `Lxx-caption.txt` records the published branded caption, not a competing math source. If a lesson changes, update the generated assets and explicitly record any later post correction.
 - `Lxx-post.json` records actual publication status, public URL and selected city. All asset paths are relative to that manifest's directory.
-- All requested posts are complete. L06–L60 remain unpublished. Additional posting, editing, cross-posting or dated scheduling requires a separate request.
+- All requested posts are complete. L09–L60 remain unpublished. Additional posting, editing, cross-posting or dated scheduling requires a separate request.
 - The 20-week course schedule remains relative. There is no posting daemon, login token or account password in this repository.

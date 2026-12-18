@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2000/svg" xmlns:ns2="http://creativecommons.org/ns#" xmlns:ns4="http://www.w3.org/1999/xlink" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" width="146pt" height="26pt" viewBox="0 0 146 26" version="1.1">
+ <ns0:metadata>
+  <rdf:RDF>
+   <ns2:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+    <dc:date>2026-12-18T16:42:34.063616</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <ns2:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </ns2:Agent>
+    </dc:creator>
+   </ns2:Work>
+  </rdf:RDF>
+ </ns0:metadata>
+ <ns0:defs>
+  <ns0:style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</ns0:style>
+ </ns0:defs>
+ <ns0:g id="figure_1">
+  <ns0:g id="text_1">
+
+   <ns0:g style="fill: #17243b" transform="translate(0 25) scale(0.54 -0.54)">
+    <ns0:defs>
+     <ns0:path id="STIXGeneral-Italic-5b" d="M 1555 2272  L 1632 1907  Q 1971 2426 2179 2624  Q 2387 2822 2598 2822  Q 2714 2822 2787 2755  Q 2861 2688 2861 2585  Q 2861 2483 2800 2419  Q 2739 2355 2643 2355  Q 2586 2355 2490 2409  Q 2394 2464 2310 2464  Q 2125 2464 1683 1690  Q 1683 1606 1734 1402  L 1939 544  Q 2003 282 2131 282  Q 2234 282 2432 538  Q 2451 563 2476 598  Q 2502 634 2521 662  Q 2541 691 2566 717  L 2662 659  Q 2387 230 2227 80  Q 2067 -70 1882 -70  Q 1728 -70 1645 26  Q 1562 122 1504 365  L 1318 1126  L 755 365  Q 557 96 432 13  Q 307 -70 147 -70  Q 0 -70 -86 0  Q -173 70 -173 198  Q -173 294 -112 361  Q -51 429 45 429  Q 122 429 250 358  Q 346 301 416 301  Q 525 301 742 614  L 1267 1357  L 1088 2150  Q 1024 2432 969 2509  Q 915 2586 794 2586  Q 717 2586 544 2541  L 429 2509  L 410 2611  L 480 2637  Q 992 2822 1229 2822  Q 1350 2822 1420 2707  Q 1491 2592 1555 2272  z " transform="scale(0.015625)" />
+     <ns0:path id="STIXGeneral-Regular-3ae" d="M 5478 1651  L 5478 1587  Q 4742 1274 3955 365  L 3827 486  Q 4006 742 4352 1101  Q 4442 1190 4442 1280  Q 4442 1408 4275 1408  L 448 1408  L 448 1830  L 4282 1830  Q 4333 1830 4390 1878  Q 4448 1926 4448 1971  Q 4448 2042 4358 2131  Q 4032 2445 3834 2746  L 3962 2867  Q 4755 1952 5478 1651  z " transform="scale(0.015625)" />
+     <ns0:path id="STIXGeneral-Regular-431" d="M 5466 1421  Q 5466 902 5114 451  Q 4762 0 4198 0  Q 3827 0 3529 227  Q 3232 454 2912 928  Q 2451 0 1574 0  Q 1120 0 784 329  Q 448 659 448 1280  Q 448 1613 541 1881  Q 634 2150 771 2307  Q 909 2464 1081 2569  Q 1254 2675 1398 2713  Q 1542 2752 1670 2752  Q 2054 2752 2345 2569  Q 2637 2387 3066 1811  Q 3328 2285 3593 2518  Q 3859 2752 4301 2752  Q 4768 2752 5117 2390  Q 5466 2029 5466 1421  z M 3194 1568  L 3194 1549  Q 3565 941 3846 659  Q 4128 378 4442 378  Q 4710 378 4896 605  Q 5082 832 5082 1139  Q 5082 1594 4842 1904  Q 4602 2214 4192 2214  Q 3994 2214 3830 2160  Q 3667 2106 3539 1984  Q 3411 1862 3353 1792  Q 3296 1722 3194 1568  z M 2771 1158  L 2771 1178  Q 2406 1779 2096 2076  Q 1786 2374 1472 2374  Q 1203 2374 1017 2147  Q 832 1920 832 1613  Q 832 1178 1075 858  Q 1318 538 1722 538  Q 1920 538 2093 595  Q 2266 653 2400 765  Q 2534 877 2608 957  Q 2682 1037 2771 1158  z " transform="scale(0.015625)" />
+    </ns0:defs>
+    <ns0:use ns4:href="#STIXGeneral-Italic-5b" transform="translate(0 0.203125)" />
+    <ns0:use ns4:href="#STIXGeneral-Regular-3ae" transform="translate(64.399963 0.203125)" />
+    <ns0:use ns4:href="#STIXGeneral-Regular-431" transform="translate(176.999878 0.203125)" />
+   </ns0:g>
+  </ns0:g>
+ </ns0:g>
+</ns0:svg>

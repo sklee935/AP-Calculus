@@ -1,0 +1,42 @@
+[
+  {
+    "card": 1,
+    "en": "Infinite limits and limits at infinity. What happens to (3x² − x)/(2x² + 7) as x → ∞?",
+    "ko": "무한극한과 무한대극한. x가 무한대로 갈 때 (3x² − x)/(2x² + 7)은 어디에 가까워질까요?"
+  },
+  {
+    "card": 2,
+    "en": "Compare x → ∞ with f(x) → ∞ as x → a.",
+    "ko": "x가 무한대로 갈 때와 x가 a에 다가가며 함숫값이 무한대로 갈 때를 구별하세요."
+  },
+  {
+    "card": 3,
+    "en": "From x = 1 to 20, the blue curve (3x² − x)/(2x² + 7) rises toward the dashed line y = 1.5.",
+    "ko": "x가 1에서 20까지 증가할 때 파란 곡선은 아래에서 점선 y = 1.5에 가까워집니다."
+  },
+  {
+    "card": 4,
+    "en": "Divide by x² to get (3 − 1/x)/(2 + 7/x²).",
+    "ko": "분자와 분모를 x²으로 나누면 (3 − 1/x)/(2 + 7/x²)입니다."
+  },
+  {
+    "card": 5,
+    "en": "Both 1/x and 7/x² tend to zero as x grows.",
+    "ko": "x가 커지면 1/x와 7/x²은 모두 0으로 갑니다."
+  },
+  {
+    "card": 6,
+    "en": "The limit is (3 − 0)/(2 + 0) = 3/2.",
+    "ko": "극한은 3/2이고 수평점근선은 y = 1.5입니다."
+  },
+  {
+    "card": 7,
+    "en": "Compare horizontal y = b with vertical x = a.",
+    "ko": "수평점근선 y = b와 수직점근선 x = a를 구별하세요."
+  },
+  {
+    "card": 8,
+    "en": "Evaluate the limit of 1/(x − 2)² as x → 2. Check both sides.",
+    "ko": "x가 2로 갈 때 1/(x − 2)²의 극한을 구하세요. 양쪽에서 분모의 부호를 확인하세요."
+  }
+]

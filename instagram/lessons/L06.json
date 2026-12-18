@@ -22,8 +22,8 @@
   ],
   "example_origin": "adapted from linked textbook items; independently verified calculations",
   "learning_goal": {
-    "en": "Check that the value exists, the limit exists, and they agree.",
-    "ko": "함숫값, 극한의 존재, 두 값의 일치를 차례로 확인합니다."
+    "en": "At x = 2, compare the left limit, the right limit and f(2).",
+    "ko": "x = 2에서 좌극한, 우극한, 함숫값을 비교하세요."
   },
   "slides": [
     {
@@ -33,137 +33,140 @@
         "en": "Continuity and discontinuity"
       },
       "notes": {
-        "en": "Continuity requires the nearby value to match the defined value.",
-        "ko": "연속이려면 가까워지는 값과 정해진 값이 일치해야 합니다."
+        "en": "Which value of k makes the two pieces meet at x = 2?",
+        "ko": "x = 2에서 두 그래프가 이어지려면 k는 얼마일까요?"
       },
       "math": [
-        "f(x)=kx+1\\ (x<2)"
+        "f(x)=kx+1\\quad(x<2)",
+        "f(x)=x^2+5\\quad(x\\geq 2)"
       ],
       "visual": null,
       "annotation": null,
       "alt_text": {
-        "en": "Continuity and discontinuity. Continuity requires the nearby value to match the defined value.",
-        "ko": "연속과 불연속. 연속이려면 가까워지는 값과 정해진 값이 일치해야 합니다."
+        "en": "Continuity and discontinuity. Which value of k makes the two pieces meet at x = 2?",
+        "ko": "연속과 불연속. x = 2에서 두 그래프가 이어지려면 k는 얼마일까요?"
       }
     },
     {
       "number": 2,
       "title": {
-        "en": "Check the conditions",
-        "ko": "먼저 조건을 확인"
+        "en": "Which rule gives f(2)?",
+        "ko": "어느 식에 2를 넣을까요?"
       },
       "notes": {
-        "en": "The other branch is x²+5 for x≥2. Match both sides and the point value.",
-        "ko": "다른 조각은 x≥2에서 x²+5입니다. 양쪽 극한과 점의 값을 맞추세요."
+        "en": "Look for the equality sign. Only the second rule includes 2.",
+        "ko": "등호를 찾아보세요. 두 번째 식에만 2가 포함됩니다."
       },
       "math": [
-        "f(x)=x^2+5\\quad(x\\ge2)"
+        "x<2\\quad\\mathrm{vs.}\\quad x\\geq 2"
       ],
       "visual": null,
       "annotation": null,
       "alt_text": {
-        "en": "Check the conditions. The other branch is x²+5 for x≥2. Match both sides and the point value.",
-        "ko": "먼저 조건을 확인. 다른 조각은 x≥2에서 x²+5입니다. 양쪽 극한과 점의 값을 맞추세요."
+        "en": "Which rule gives f(2)? Look for the equality sign. Only the second rule includes 2.",
+        "ko": "어느 식에 2를 넣을까요? 등호를 찾아보세요. 두 번째 식에만 2가 포함됩니다."
       }
     },
     {
       "number": 3,
       "title": {
-        "en": "Connect the idea",
-        "ko": "개념을 눈으로 연결"
+        "en": "Three values must agree",
+        "ko": "세 값이 같아야 해요"
       },
       "notes": {
-        "en": "Check that the value exists, the limit exists, and they agree.",
-        "ko": "함숫값, 극한의 존재, 두 값의 일치를 차례로 확인합니다."
+        "en": "At x = 2, compare the left limit, the right limit and f(2).",
+        "ko": "x = 2에서 좌극한, 우극한, 함숫값을 비교하세요."
       },
       "math": [
-        "\\lim_{x\\to a}f(x)=f(a)"
+        "\\lim_{x\\to 2^-}f(x)=\\lim_{x\\to 2^+}f(x)=f(2)"
       ],
       "visual": null,
       "annotation": null,
       "alt_text": {
-        "en": "Connect the idea. Check that the value exists, the limit exists, and they agree.",
-        "ko": "개념을 눈으로 연결. 함숫값, 극한의 존재, 두 값의 일치를 차례로 확인합니다."
+        "en": "Three values must agree. At x = 2, compare the left limit, the right limit and f(2).",
+        "ko": "세 값이 같아야 해요. x = 2에서 좌극한, 우극한, 함숫값을 비교하세요."
       }
     },
     {
       "number": 4,
       "title": {
-        "en": "Step 1  Set it up",
-        "ko": "1단계  식을 세우기"
+        "en": "Start on the right",
+        "ko": "오른쪽부터 살펴보기"
       },
       "notes": {
-        "en": "The branch containing the point determines its actual value.",
-        "ko": "그 점을 포함하는 조각으로 실제 함숫값을 정합니다."
+        "en": "The polynomial on the right is continuous, so its limit equals f(2).",
+        "ko": "오른쪽 식은 다항식이므로 우극한은 f(2)와 같습니다."
       },
       "math": [
-        "f(2)=2^2+5=9"
+        "\\lim_{x\\to 2^+}f(x)=f(2)=2^2+5=9"
       ],
       "visual": null,
       "annotation": null,
       "alt_text": {
-        "en": "Step 1  Set it up. The branch containing the point determines its actual value.",
-        "ko": "1단계  식을 세우기. 그 점을 포함하는 조각으로 실제 함숫값을 정합니다."
+        "en": "Start on the right. The polynomial on the right is continuous, so its limit equals f(2).",
+        "ko": "오른쪽부터 살펴보기. 오른쪽 식은 다항식이므로 우극한은 f(2)와 같습니다."
       }
     },
     {
       "number": 5,
       "title": {
-        "en": "Step 2  Work carefully",
-        "ko": "2단계  이유를 따라 계산"
+        "en": "Match the left limit",
+        "ko": "좌극한 맞추기"
       },
       "notes": {
-        "en": "The left limit must equal the right limit and the value 9.",
-        "ko": "좌극한이 우극한과 함숫값 9에 같아야 합니다."
+        "en": "The left rule gives the limit as x approaches 2, even though it excludes 2.",
+        "ko": "왼쪽 식에 2가 포함되지 않아도 그 식으로 좌극한을 구할 수 있어요."
       },
       "math": [
+        "\\lim_{x\\to 2^-}(kx+1)=2k+1",
         "2k+1=9"
       ],
       "visual": null,
       "annotation": null,
       "alt_text": {
-        "en": "Step 2  Work carefully. The left limit must equal the right limit and the value 9.",
-        "ko": "2단계  이유를 따라 계산. 좌극한이 우극한과 함숫값 9에 같아야 합니다."
+        "en": "Match the left limit. The left rule gives the limit as x approaches 2, even though it excludes 2.",
+        "ko": "좌극한 맞추기. 왼쪽 식에 2가 포함되지 않아도 그 식으로 좌극한을 구할 수 있어요."
       }
     },
     {
       "number": 6,
       "title": {
-        "en": "Step 3  Interpret",
-        "ko": "3단계  결과의 의미"
+        "en": "Check the join",
+        "ko": "두 그래프가 만나는지 확인"
       },
       "notes": {
-        "en": "Each polynomial piece is continuous elsewhere, so matching the junction finishes the job.",
-        "ko": "다른 점에서는 각 다항식이 연속이므로 접합점만 맞추면 됩니다."
+        "en": "With k = 4, both sides approach 9. That is also the value at x = 2.",
+        "ko": "k = 4이면 양쪽 모두 9에 가까워지고 함숫값도 9입니다."
       },
       "math": [
-        "k=4"
+        "2k=8\\quad\\Rightarrow\\quad k=4",
+        "4\\cdot 2+1=9"
       ],
       "visual": null,
       "annotation": null,
       "alt_text": {
-        "en": "Step 3  Interpret. Each polynomial piece is continuous elsewhere, so matching the junction finishes the job.",
-        "ko": "3단계  결과의 의미. 다른 점에서는 각 다항식이 연속이므로 접합점만 맞추면 됩니다."
+        "en": "Check the join. With k = 4, both sides approach 9. That is also the value at x = 2.",
+        "ko": "두 그래프가 만나는지 확인. k = 4이면 양쪽 모두 9에 가까워지고 함숫값도 9입니다."
       }
     },
     {
       "number": 7,
       "title": {
-        "en": "Avoid this mistake",
-        "ko": "이 실수는 피하세요"
+        "en": "Can one point fix a jump?",
+        "ko": "한 점만 고치면 될까요?"
       },
       "notes": {
-        "en": "Fixing a single point can repair a hole, but not a jump between different limits.",
-        "ko": "한 점의 값을 바꿔 구멍은 메울 수 있지만 점프는 없앨 수 없습니다."
+        "en": "Try k = 3. The two sides approach 7 and 9. Changing f(2) alone cannot fix this jump.",
+        "ko": "k = 3이면 좌극한은 7, 우극한은 9입니다. f(2)만 바꿔서는 두 값이 같아지지 않아요."
       },
       "math": [
-        "\\mathrm{value}\\ +\\ \\mathrm{limit}\\ +\\ \\mathrm{agreement}"
+        "k=3:\\quad 2(3)+1=7\\ne 9"
       ],
       "visual": null,
       "annotation": null,
       "alt_text": {
-        "en": "Avoid this mistake. Fixing a single point can repair a hole, but not a jump between different limits.",
-        "ko": "이 실수는 피하세요. 한 점의 값을 바꿔 구멍은 메울 수 있지만 점프는 없앨 수 없습니다."
+        "en": "Can one point fix a jump? Try k = 3. The two sides approach 7 and 9. Changing f(2) alone cannot fix this jump.",
+        "ko": "한 점만 고치면 될까요? k = 3이면 좌극한은 7, 우극한은 9입니다. f(2)만 바꿔서는 두 값이 같아지지 않아요."
       }
     },
     {
@@ -173,8 +176,8 @@
         "ko": "직접 풀어보세요"
       },
       "notes": {
-        "en": "Choose a so that g is continuous at 1.",
-        "ko": "1에서 연속이 되도록 a를 정하세요."
+        "en": "Find a so that g is continuous at x = 1. Which rule gives g(1)?",
+        "ko": "x = 1에서 g가 연속이 되도록 a를 구하세요. 어느 식으로 g(1)을 구할까요?"
       },
       "math": [
         "g(x)=ax\\ (x<1)",
@@ -183,8 +186,8 @@
       "visual": null,
       "annotation": null,
       "alt_text": {
-        "en": "Your turn. Choose a so that g is continuous at 1.",
-        "ko": "직접 풀어보세요. 1에서 연속이 되도록 a를 정하세요."
+        "en": "Your turn. Find a so that g is continuous at x = 1. Which rule gives g(1)?",
+        "ko": "직접 풀어보세요. x = 1에서 g가 연속이 되도록 a를 구하세요. 어느 식으로 g(1)을 구할까요?"
       }
     }
   ],
@@ -194,12 +197,12 @@
       "g(x)=x+2\\ (x\\ge1)"
     ],
     "prompt": {
-      "en": "Choose a so that g is continuous at 1.",
-      "ko": "1에서 연속이 되도록 a를 정하세요."
+      "en": "Find a so that g is continuous at x = 1. Which rule gives g(1)?",
+      "ko": "x = 1에서 g가 연속이 되도록 a를 구하세요. 어느 식으로 g(1)을 구할까요?"
     },
     "answer": {
-      "en": "a=3. The left limit a must match the right limit and point value 3.",
-      "ko": "a=3입니다. 좌극한 a가 우극한과 함숫값 3에 같아야 합니다."
+      "en": "a = 3. At x = 1, the right limit and g(1) are 3. The left limit is a.",
+      "ko": "a = 3입니다. x = 1에서 우극한과 g(1)은 3이고 좌극한은 a이므로 두 값이 같아야 합니다."
     }
   },
   "verification": [
@@ -213,8 +216,8 @@
     }
   ],
   "caption": {
-    "en": "AP Calculus AB • L06\nContinuity and discontinuity\n\nContinuity requires the nearby value to match the defined value.\nCheck that the value exists, the limit exists, and they agree.\n\n1. The branch containing the point determines its actual value.\n2. The left limit must equal the right limit and the value 9.\n3. Each polynomial piece is continuous elsewhere, so matching the junction finishes the job.\n\nRemember: Fixing a single point can repair a hole, but not a jump between different limits.\n\nCHECK ANSWER — try card 8 first\na=3. The left limit a must match the right limit and point value 3.",
-    "ko": "AP Calculus AB • 06강\n연속과 불연속\n\n연속이려면 가까워지는 값과 정해진 값이 일치해야 합니다.\n함숫값, 극한의 존재, 두 값의 일치를 차례로 확인합니다.\n\n1. 그 점을 포함하는 조각으로 실제 함숫값을 정합니다.\n2. 좌극한이 우극한과 함숫값 9에 같아야 합니다.\n3. 다른 점에서는 각 다항식이 연속이므로 접합점만 맞추면 됩니다.\n\n실수 점검: 한 점의 값을 바꿔 구멍은 메울 수 있지만 점프는 없앨 수 없습니다.\n\n확인 문제 정답 — 8번 카드를 먼저 풀어보세요\na=3입니다. 좌극한 a가 우극한과 함숫값 3에 같아야 합니다."
+    "en": "AP Calculus AB • L06\nWhich rule gives f(2)?\n\nLook for the equality sign. The rule x² + 5 applies at x = 2, so f(2) and the right limit are both 9. From the left, kx + 1 approaches 2k + 1. For continuity, 2k + 1 = 9, so k = 4.\n\nChanging a single point cannot fix a jump.\n\nTry card 8 first. Then check your answer below.\n\na = 3. At x = 1, the right limit and g(1) are 3. The left limit is a.",
+    "ko": "AP Calculus AB • 06강\nf(2)는 어느 식으로 구할까요?\n\n등호를 먼저 찾아보세요. x = 2에서는 x² + 5를 쓰므로 함숫값과 우극한은 모두 9입니다. 왼쪽에서 kx + 1은 2k + 1에 가까워져요. 연속이려면 2k + 1 = 9이므로 k = 4입니다.\n\n좌우극한이 다르면 한 점만 고쳐도 연속이 되지 않아요.\n\n8번 카드를 먼저 풀고 아래에서 정답을 확인하세요.\n\na = 3입니다. x = 1에서 우극한과 g(1)은 3이고 좌극한은 a이므로 두 값이 같아야 합니다."
   },
   "graph_description": null
 }

@@ -1,0 +1,18 @@
+AP Calculus AB • L07
+If x tends to infinity, does f(x) have to?
+
+Divide (3x² − x)/(2x² + 7) by x² on top and bottom. As x → ∞, the terms 1/x and 7/x² vanish. The denominator tends to 2, so the limit is 3/2. The horizontal asymptote is y = 1.5.
+
+AP Calculus AB • 07강
+x가 무한대로 가면 함숫값도 무한대로 갈까요?
+
+(3x² − x)/(2x² + 7)의 분자와 분모를 x²으로 나눠 보세요. x → ∞일 때 1/x와 7/x²은 0으로 갑니다. 분모는 2에 가까워지므로 극한은 3/2이고 수평점근선은 y = 1.5입니다.
+
+──────────
+Try card 8 first • 8번 카드를 먼저 풀어보세요
+
++∞. As x → 2 from either side, (x − 2)² approaches 0 through positive values. The line x = 2 is a vertical asymptote.
+양쪽에서 x가 2에 다가갈 때 (x − 2)²은 양수인 채로 0에 가까워져요. 따라서 극한은 +∞이고 수직점근선은 x = 2입니다.
+
+Logos Crest Math Academy | Suwanee, GA
+#SuwaneeMath #APCalculusAB #Calculus #미적분 #수학공부

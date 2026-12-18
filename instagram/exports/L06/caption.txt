@@ -1,33 +1,25 @@
 AP Calculus AB • L06
-Continuity and discontinuity
+Which rule gives f(2)?
 
-Continuity requires the nearby value to match the defined value.
-Check that the value exists, the limit exists, and they agree.
+Look for the equality sign. The rule x² + 5 applies at x = 2, so f(2) and the right limit are both 9. From the left, kx + 1 approaches 2k + 1. For continuity, 2k + 1 = 9, so k = 4.
 
-1. The branch containing the point determines its actual value.
-2. The left limit must equal the right limit and the value 9.
-3. Each polynomial piece is continuous elsewhere, so matching the junction finishes the job.
+Changing a single point cannot fix a jump.
 
-Remember: Fixing a single point can repair a hole, but not a jump between different limits.
+Try card 8 first. Then check your answer below.
 
-CHECK ANSWER — try card 8 first
-a=3. The left limit a must match the right limit and point value 3.
+a = 3. At x = 1, the right limit and g(1) are 3. The left limit is a.
 
 ──────────
 
 AP Calculus AB • 06강
-연속과 불연속
+f(2)는 어느 식으로 구할까요?
 
-연속이려면 가까워지는 값과 정해진 값이 일치해야 합니다.
-함숫값, 극한의 존재, 두 값의 일치를 차례로 확인합니다.
+등호를 먼저 찾아보세요. x = 2에서는 x² + 5를 쓰므로 함숫값과 우극한은 모두 9입니다. 왼쪽에서 kx + 1은 2k + 1에 가까워져요. 연속이려면 2k + 1 = 9이므로 k = 4입니다.
 
-1. 그 점을 포함하는 조각으로 실제 함숫값을 정합니다.
-2. 좌극한이 우극한과 함숫값 9에 같아야 합니다.
-3. 다른 점에서는 각 다항식이 연속이므로 접합점만 맞추면 됩니다.
+좌우극한이 다르면 한 점만 고쳐도 연속이 되지 않아요.
 
-실수 점검: 한 점의 값을 바꿔 구멍은 메울 수 있지만 점프는 없앨 수 없습니다.
+8번 카드를 먼저 풀고 아래에서 정답을 확인하세요.
 
-확인 문제 정답 — 8번 카드를 먼저 풀어보세요
-a=3입니다. 좌극한 a가 우극한과 함숫값 3에 같아야 합니다.
+a = 3입니다. x = 1에서 우극한과 g(1)은 3이고 좌극한은 a이므로 두 값이 같아야 합니다.
 
 #APCalculusAB #Calculus #미적분 #수학공부

@@ -1,0 +1,50 @@
+{
+  "lesson_id": "L06",
+  "account": "logoscrest.math",
+  "status": "published",
+  "prepared_local_date": "2026-12-18",
+  "timezone": "America/New_York",
+  "location_requested": "Suwanee, Georgia",
+  "caption_file": "L06-caption.txt",
+  "cards": [
+    "../exports/L06/01.png",
+    "../exports/L06/02.png",
+    "../exports/L06/03.png",
+    "../exports/L06/04.png",
+    "../exports/L06/05.png",
+    "../exports/L06/06.png",
+    "../exports/L06/07.png",
+    "../exports/L06/08.png"
+  ],
+  "alt_text_file": "L06-alt-text.json",
+  "aspect_ratio": "4:5",
+  "carousel_count": 8,
+  "alt_text_join": " | ",
+  "facebook_crosspost": false,
+  "user_authorized_manual_publication": true,
+  "verification": {
+    "local_read_only_validator": {
+      "slides": 8,
+      "math_checks": 2,
+      "pngs": 8
+    },
+    "contact_sheet_reviewed": true,
+    "live_post_verified": true,
+    "target_account_login_confirmed": true,
+    "instagram_share_success": true,
+    "public_profile_post_count": 6,
+    "carousel_advanced_through_index": 8,
+    "visual_review_live_cards": [
+      8
+    ],
+    "caption_and_location_verified": true,
+    "alt_text_entries_verified": 8,
+    "live_alt_text_matches": 8
+  },
+  "local_date": "2026-12-18",
+  "post_url": "https://www.instagram.com/p/DhGwM6eG0nC/",
+  "verified_at_utc": "2026-12-18T21:50:00Z",
+  "location_selected": "Suwanee, Georgia",
+  "location_url": "https://www.instagram.com/explore/locations/229850873/suwanee-georgia/",
+  "published_at_utc": "2026-12-18T21:47:20Z"
+}
