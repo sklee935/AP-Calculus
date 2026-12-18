@@ -6,11 +6,11 @@
 
 | 강의 | 주/요일 | 주제 | 카드 미리보기 | 게시 자료 |
 |---|---|---|---|---|
-| [L01](lessons/L01.json) | 1 / Monday | What a limit means<br>극한의 뜻 | [8장](exports/L01/preview.jpg) | [PNG 폴더](exports/L01/) · [캡션](exports/L01/caption.txt) · [대체텍스트](exports/L01/alt-text.json) |
-| [L02](lessons/L02.json) | 1 / Wednesday | One-sided limits<br>좌우극한 | [8장](exports/L02/preview.jpg) | [PNG 폴더](exports/L02/) · [캡션](exports/L02/caption.txt) · [대체텍스트](exports/L02/alt-text.json) |
-| [L03](lessons/L03.json) | 1 / Friday | Limits from tables and graphs<br>표와 그래프의 극한 | [8장](exports/L03/preview.jpg) | [PNG 폴더](exports/L03/) · [캡션](exports/L03/caption.txt) · [대체텍스트](exports/L03/alt-text.json) |
-| [L04](lessons/L04.json) | 2 / Monday | Factoring and conjugates<br>인수분해와 켤레식 | [8장](exports/L04/preview.jpg) | [PNG 폴더](exports/L04/) · [캡션](exports/L04/caption.txt) · [대체텍스트](exports/L04/alt-text.json) |
-| [L05](lessons/L05.json) | 2 / Wednesday | Trigonometric limits and squeezing<br>삼각극한과 조임정리 | [8장](exports/L05/preview.jpg) | [PNG 폴더](exports/L05/) · [캡션](exports/L05/caption.txt) · [대체텍스트](exports/L05/alt-text.json) |
+| [L01](lessons/L01.json) | 1 / Monday | What a limit means<br>극한의 뜻 | [8장](exports/L01/preview.jpg) | [PNG 폴더](exports/L01/) · [캡션](exports/L01/caption.txt) · [대체텍스트](exports/L01/alt-text.json) · [Instagram](https://www.instagram.com/p/DfftFgOGyO5/) |
+| [L02](lessons/L02.json) | 1 / Wednesday | One-sided limits<br>좌우극한 | [8장](exports/L02/preview.jpg) | [PNG 폴더](exports/L02/) · [캡션](exports/L02/caption.txt) · [대체텍스트](exports/L02/alt-text.json) · [Instagram](https://www.instagram.com/p/DffuwIvm9b1/) |
+| [L03](lessons/L03.json) | 1 / Friday | Limits from tables and graphs<br>표와 그래프의 극한 | [8장](exports/L03/preview.jpg) | [PNG 폴더](exports/L03/) · [캡션](exports/L03/caption.txt) · [대체텍스트](exports/L03/alt-text.json) · [Instagram](https://www.instagram.com/p/DffwVVDmwZf/) |
+| [L04](lessons/L04.json) | 2 / Monday | Factoring and conjugates<br>인수분해와 켤레식 | [8장](exports/L04/preview.jpg) | [PNG 폴더](exports/L04/) · [캡션](exports/L04/caption.txt) · [대체텍스트](exports/L04/alt-text.json) · [Instagram](https://www.instagram.com/p/DffwrPmGwgb/) |
+| [L05](lessons/L05.json) | 2 / Wednesday | Trigonometric limits and squeezing<br>삼각극한과 조임정리 | [8장](exports/L05/preview.jpg) | [PNG 폴더](exports/L05/) · [캡션](exports/L05/caption.txt) · [대체텍스트](exports/L05/alt-text.json) · [Instagram](https://www.instagram.com/p/DhGqIPTm-GM/) |
 | [L06](lessons/L06.json) | 2 / Friday | Continuity and discontinuity<br>연속과 불연속 | [8장](exports/L06/preview.jpg) | [PNG 폴더](exports/L06/) · [캡션](exports/L06/caption.txt) · [대체텍스트](exports/L06/alt-text.json) |
 | [L07](lessons/L07.json) | 3 / Monday | Infinite limits and limits at infinity<br>무한극한과 무한대극한 | [8장](exports/L07/preview.jpg) | [PNG 폴더](exports/L07/) · [캡션](exports/L07/caption.txt) · [대체텍스트](exports/L07/alt-text.json) |
 | [L08](lessons/L08.json) | 3 / Wednesday | The intermediate value theorem<br>중간값정리 | [8장](exports/L08/preview.jpg) | [PNG 폴더](exports/L08/) · [캡션](exports/L08/caption.txt) · [대체텍스트](exports/L08/alt-text.json) |

@@ -1,6 +1,6 @@
 # Manual publication log / 수동 게시 기록
 
-The user requested the profile launch and first post, then one more post, then **two additional** posts. On 2026-11-08 (America/New_York), these four publications were completed on [@logoscrest.math](https://www.instagram.com/logoscrest.math/).
+[@logoscrest.math](https://www.instagram.com/logoscrest.math/) published L01–L04 on 2026-11-08 and L05 on 2026-12-18 (America/New_York).
 
 | Lesson | Published content | Location | Record |
 |---|---|---|---|
@@ -8,6 +8,7 @@ The user requested the profile launch and first post, then one more post, then *
 | L02 · 좌우극한 / One-sided limits | [Eight-card Instagram carousel](https://www.instagram.com/p/DffuwIvm9b1/) | [Suwanee, Georgia](https://www.instagram.com/explore/locations/229850873/suwanee-georgia/) | [Post manifest](L02-post.json) · [Actual caption](L02-caption.txt) |
 | L03 · 표와 그래프의 극한 / Limits from tables and graphs | [Eight-card Instagram carousel](https://www.instagram.com/p/DffwVVDmwZf/) | [Suwanee, Georgia](https://www.instagram.com/explore/locations/229850873/suwanee-georgia/) | [Post manifest](L03-post.json) · [Actual caption](L03-caption.txt) |
 | L04 · 인수분해와 켤레식 / Factoring and conjugates | [Eight-card Instagram carousel](https://www.instagram.com/p/DffwrPmGwgb/) | [Suwanee, Georgia](https://www.instagram.com/explore/locations/229850873/suwanee-georgia/) | [Post manifest](L04-post.json) · [Actual caption](L04-caption.txt) |
+| L05 · 삼각극한과 조임정리 / Trigonometric limits and squeezing | [Eight-card Instagram carousel](https://www.instagram.com/p/DhGqIPTm-GM/) | [Suwanee, Georgia](https://www.instagram.com/explore/locations/229850873/suwanee-georgia/) | [Post manifest](L05-post.json) · [Actual caption](L05-caption.txt) |
 
 For **L01**, the original eight PNGs were uploaded in `01.png`–`08.png` order with **4:5** selected and the original filter retained. The branded caption adds the public academy name, city and five topic/location hashtags to the validated bilingual lesson. All eight alt texts came from the lesson export, joined as `English | 한국어` because Instagram's single-line fields remove newlines. The caption, original function restriction `x≠3`, check restriction `x≠4`, and answers 6 and 8 were retained. No Facebook cross-post was enabled.
 
@@ -17,11 +18,11 @@ For **L02**, the same 8-card order, 4:5 ratio, original filter, bilingual alt-te
 
 For **L03 and L04**, each post uses the original eight PNGs in numerical order, 4:5 ratio, original filter, bilingual alt text joined with ` | `, and the Suwanee, Georgia city tag. Canonical English/Korean caption bodies are preserved with the same brand introduction and five hashtags. L03's 1,031-character caption explains the distinction between limit 2 and point value 4; its check answer is 4 despite h(2)=10. L04's 929-character caption preserves conjugate multiplication, nonzero cancellation and the check answer 4 with x≠2. Both local contact sheets were reviewed and combined validation passed 16 cards, 4 math checks and 16 PNGs. Instagram confirmed each share and the profile count increased to three, then **four posts**. Both carousels reached index 8. Published cards visually reviewed: L03 1/3/8 (graph: open (1,2), filled (1,4)); L04 1/5/8 (dense cancellation step retains x≠4). No Facebook cross-post was enabled. This completes the request for exactly two additional posts.
 
-## Continue safely
+For **L05**, Instagram confirmed publication of the eight original 4:5 PNGs in order. We checked the 1,151-character caption and all eight bilingual alt texts in the editor. Facebook sharing was disabled for this post only. The profile showed five posts. We verified the live Suwanee city tag, bilingual caption, check answer 3/2 and carousel indices 1–8. Live visual review covered the title, graph and exercise (1/3/8). The graph legend overlaps a curve at the left. The caption includes the inequality −x² ≤ x² sin(1/x) ≤ x² for x≠0 near 0.
 
-**Pending request, 2026-11-12:** the user authorized one additional post including actual Instagram publication. [L05 caption](L05-caption.txt) and [prepared manifest](L05-post.json) are ready. The 1,151-character caption preserves both canonical language bodies and supplements the radians, x≠0 and squeeze-inequality conditions. Local validation passed 8 cards, 2 math checks and 8 PNGs; the eight-card contact sheet was reviewed. Browser input/tab control could not be restored, so no upload or Share action was performed and no L05 post URL is confirmed. Login to @logoscrest.math was subsequently confirmed, but browser input still failed. A publisher-connector alternative has not returned a connected Instagram target. The user requests agent-managed completion without further manual UI steps; do not repeat account-switch or file-chooser requests. No upload, scheduled-post creation or actual publication was confirmed. When control or an eligible publisher target becomes available, check for duplicates and complete the already-authorized post. Do not describe the prepared record as a published post.
+## Continue safely
 
 - `../lessons/Lxx.json` remains the editable teaching-script and answer authority. `Lxx-caption.txt` records the published branded caption, not a competing math source. If a lesson changes, update the generated assets and explicitly record any later post correction.
 - `Lxx-post.json` records actual publication status, public URL and selected city. All asset paths are relative to that manifest's directory.
-- L05 is currently authorized for one manual publication, pending browser recovery. Subsequent posting, editing, cross-posting and dated scheduling require a separate user request. L06–L60 remain prepared assets; do not post them just because they are ready.
+- All requested posts are complete. L06–L60 remain unpublished. Additional posting, editing, cross-posting or dated scheduling requires a separate request.
 - The 20-week course schedule remains relative. There is no posting daemon, login token or account password in this repository.
