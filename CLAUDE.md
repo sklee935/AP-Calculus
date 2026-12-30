@@ -1,9 +1,11 @@
 # Claude Code and other tools
 
+Instagram · [L09](https://www.instagram.com/p/DhlWfcZm1xl/) · [L10](https://www.instagram.com/p/DhlWjzgG7eJ/) · [L11](https://www.instagram.com/p/DhlWmvDGw1A/) · 3강 24장 게시 완료.
+
 Start with [AGENTS.md](AGENTS.md), [README.md](README.md), and [docs/HANDOFF.md](docs/HANDOFF.md). These are the shared instructions and current checkpoint.
 
 Repository: https://github.com/sklee935/AP-Calculus
 
 The AB course contains 60 completed bilingual lessons and 480 cards. Edit `instagram/lessons/Lxx.json`; use the root README commands to build and validate. Textbook answers originate in `ap-calculus-ab/scripts/` Python, while `content/question_bank.json` is generated publication data. Do not edit the textbook and card answers as independent authorities.
 
-Keep conditions, units, both languages, licensed fonts and 1080×1350/80px/40px layout rules. Update the handoff and actual QA record, then commit and push verified changes to main without force pushing. All 64 Unit 1 cards were published to @logoscrest.math with the Suwanee, Georgia tag. L01–L04 went live on 2026-11-08 and L05–L08 on 2026-12-18. The latest request is complete. L09 is the next unpublished lesson. Additional posting or scheduling requires a separate request. See the [handoff](docs/HANDOFF.md), [publication log](instagram/publishing/README.md) and [brand assets](branding/logos-crest/README.md). The 20-week schedule remains relative. BC content is a future extension.
+Keep conditions, units, both languages, licensed fonts and 1080×1350/80px/40px layout rules. Update the handoff and actual QA record, then commit and push verified changes to main without force pushing. All 64 Unit 1 cards were published to @logoscrest.math with the Suwanee, Georgia tag. L01–L04 went live on 2026-11-08 and L05–L08 on 2026-12-18. The latest request is complete. L12 is the next unpublished lesson. Additional posting or scheduling requires a separate request. See the [handoff](docs/HANDOFF.md), [publication log](instagram/publishing/README.md) and [brand assets](branding/logos-crest/README.md). The 20-week schedule remains relative. BC content is a future extension.
