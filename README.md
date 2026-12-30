@@ -1,5 +1,7 @@
 # AP Calculus AB Bilingual Teaching Studio
 
+Instagram · [L12](https://www.instagram.com/p/DhlZZX2G40q/) · [L13](https://www.instagram.com/p/DhlZeLrm3Dv/) · [L14](https://www.instagram.com/p/DhlZiOAm5_I/) · 3강 24장 게시 완료.
+
 Instagram · [L09](https://www.instagram.com/p/DhlWfcZm1xl/) · [L10](https://www.instagram.com/p/DhlWjzgG7eJ/) · [L11](https://www.instagram.com/p/DhlWmvDGw1A/) · 3강 24장 게시 완료.
 
 기초 학생을 위한 **60강 × 한영 카드 8장 = 480장**과 AP Calculus AB 교재입니다. 개념의 이유, 조건 확인, 단계별 풀이, 실수 교정, 확인 문제를 차분하게 설명합니다.
@@ -22,7 +24,7 @@ Instagram · [L09](https://www.instagram.com/p/DhlWfcZm1xl/) · [L10](https://ww
 - [L07 무한극한과 무한대극한](https://www.instagram.com/p/DhGwWspmx6H/) · [카드 8장](instagram/exports/L07/preview.jpg) · [한영 캡션](instagram/publishing/L07-caption.txt)
 - [L08 중간값정리](https://www.instagram.com/p/DhGwc_Pm9Ck/) · [카드 8장](instagram/exports/L08/preview.jpg) · [한영 캡션](instagram/publishing/L08-caption.txt)
 
-다음 미게시 강의는 L12 미분가능성과 연속입니다. 20주 편성표는 상대 주차를 유지하며 자동 게시는 설정하지 않았습니다.
+다음 미게시 강의는 L15 곱의 법칙입니다. 20주 편성표는 상대 주차를 유지하며 자동 게시는 설정하지 않았습니다.
 
 HTML 갤러리는 저장소를 복제한 뒤 `python -m http.server 8000`을 실행하고 `http://localhost:8000/instagram/exports/`에서 열 수 있습니다. GitHub에서는 위 목록의 이미지 링크를 사용하세요.
 

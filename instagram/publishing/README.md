@@ -1,5 +1,7 @@
 # Manual publication log / 수동 게시 기록
 
+Instagram · [L12](https://www.instagram.com/p/DhlZZX2G40q/) · [L13](https://www.instagram.com/p/DhlZeLrm3Dv/) · [L14](https://www.instagram.com/p/DhlZiOAm5_I/) · 3강 24장 게시 완료.
+
 Instagram · [L09](https://www.instagram.com/p/DhlWfcZm1xl/) · [L10](https://www.instagram.com/p/DhlWjzgG7eJ/) · [L11](https://www.instagram.com/p/DhlWmvDGw1A/) · 3강 24장 게시 완료.
 
 [@logoscrest.math](https://www.instagram.com/logoscrest.math/) published L01–L04 on 2026-11-08 and L05–L08 on 2026-12-18 (America/New_York).
@@ -33,5 +35,5 @@ Instagram confirmed each post and showed counts of six, seven and eight. Each li
 
 - `../lessons/Lxx.json` remains the editable teaching-script and answer authority. `Lxx-caption.txt` records the published branded caption, not a competing math source. If a lesson changes, update the generated assets and explicitly record any later post correction.
 - `Lxx-post.json` records actual publication status, public URL and selected city. All asset paths are relative to that manifest's directory.
-- All requested posts are complete. L12–L60 remain unpublished. Additional posting, editing, cross-posting or dated scheduling requires a separate request.
+- All requested posts are complete. L15–L60 remain unpublished. Additional posting, editing, cross-posting or dated scheduling requires a separate request.
 - The 20-week course schedule remains relative. There is no posting daemon, login token or account password in this repository.
