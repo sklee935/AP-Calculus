@@ -1,5 +1,7 @@
 # Current handoff
 
+Instagram · [L15](https://www.instagram.com/p/DhlaM1NG9Oy/) · [L16](https://www.instagram.com/p/DhlaQH8Gx8A/) · [L17](https://www.instagram.com/p/DhlaTI_m30s/) · 3강 24장 게시 완료.
+
 Instagram · [L12](https://www.instagram.com/p/DhlZZX2G40q/) · [L13](https://www.instagram.com/p/DhlZeLrm3Dv/) · [L14](https://www.instagram.com/p/DhlZiOAm5_I/) · 3강 24장 게시 완료.
 
 Instagram · [L09](https://www.instagram.com/p/DhlWfcZm1xl/) · [L10](https://www.instagram.com/p/DhlWjzgG7eJ/) · [L11](https://www.instagram.com/p/DhlWmvDGw1A/) · 3강 24장 게시 완료.
@@ -8,7 +10,7 @@ Updated 2026-12-18. **AP Calculus AB: 60 lessons, 480 bilingual Instagram cards 
 
 ## Publication status
 
-All eight Unit 1 lessons are live on [@logoscrest.math](https://www.instagram.com/logoscrest.math/). The latest request added [L06](https://www.instagram.com/p/DhGwM6eG0nC/), [L07](https://www.instagram.com/p/DhGwWspmx6H/) and [L08](https://www.instagram.com/p/DhGwc_Pm9Ck/) on 2026-12-18. Instagram confirmed each share. The profile went from five posts to eight. We used the Suwanee, Georgia city tag and disabled Facebook sharing for each post individually. The next unpublished lesson is L15. No further posts or schedules are pending.
+All eight Unit 1 lessons are live on [@logoscrest.math](https://www.instagram.com/logoscrest.math/). The latest request added [L06](https://www.instagram.com/p/DhGwM6eG0nC/), [L07](https://www.instagram.com/p/DhGwWspmx6H/) and [L08](https://www.instagram.com/p/DhGwc_Pm9Ck/) on 2026-12-18. Instagram confirmed each share. The profile went from five posts to eight. We used the Suwanee, Georgia city tag and disabled Facebook sharing for each post individually. The next unpublished lesson is L18. No further posts or schedules are pending.
 
 For L06–L08 we revised the bilingual lesson JSON, then ran `python instagram/scripts/build.py --lessons L06,L07,L08`, `node instagram/scripts/render.mjs --lessons L06,L07,L08` and `python instagram/scripts/validate.py --lessons L06,L07,L08 --exports`. All 24 slides, six computation checks and 24 PNGs passed. After recording the three posts we regenerated the catalog with `python instagram/scripts/catalog.py` in a temporary copy and kept the updated catalog and three previews. See [QA](QA.md) for the visual review and the [publication log](../instagram/publishing/README.md) for the final captions and shortened alt texts.
 
@@ -23,7 +25,7 @@ For L06–L08 we revised the bilingual lesson JSON, then ran `python instagram/s
 - Each `instagram/exports/Lxx/`: eight final PNGs, bilingual caption, eight alt texts, editable HTML, 8-card preview and source/CSS/PNG manifest.
 - `instagram/CATALOG.md`, `instagram/schedule.csv`, browser gallery: 20 relative weeks, Monday/Wednesday/Friday. No dated or automated course schedule.
 - Separate user-requested launch: [@logoscrest.math](https://www.instagram.com/logoscrest.math/) now uses **Logos Crest Math Academy | Suwanee**, the book/cross/geometry crest avatar, and a Suwanee, GA bilingual-study bio. Public brand assets and the exact built-in image-generation prompt are under `branding/logos-crest/`.
-- **L01–L04 manually published on 2026-11-08** under separate user requests, each as an 8-card 4:5 carousel with bilingual caption/alt text and the Suwanee, Georgia city tag. [L01](https://www.instagram.com/p/DfftFgOGyO5/) · [L02](https://www.instagram.com/p/DffuwIvm9b1/) · [L03: tables and graphs](https://www.instagram.com/p/DffwVVDmwZf/) · [L04: factoring and conjugates](https://www.instagram.com/p/DffwrPmGwgb/) · [publication log](../instagram/publishing/README.md). L05–L08 were published on 2026-12-18. L15–L60 remain unpublished. No Facebook cross-post.
+- **L01–L04 manually published on 2026-11-08** under separate user requests, each as an 8-card 4:5 carousel with bilingual caption/alt text and the Suwanee, Georgia city tag. [L01](https://www.instagram.com/p/DfftFgOGyO5/) · [L02](https://www.instagram.com/p/DffuwIvm9b1/) · [L03: tables and graphs](https://www.instagram.com/p/DffwVVDmwZf/) · [L04: factoring and conjugates](https://www.instagram.com/p/DffwrPmGwgb/) · [publication log](../instagram/publishing/README.md). L05–L08 were published on 2026-12-18. L18–L60 remain unpublished. No Facebook cross-post.
 - HTML/CSS + SVG + Playwright renderer; portable LibreOffice/Poppler textbook conversion; read-only validators, seven regression tests and GitHub Actions workflow.
 
 ## Setup and commands
