@@ -1,5 +1,7 @@
 # AP Calculus AB Bilingual Teaching Studio
 
+Instagram · [L33](https://www.instagram.com/p/DhmOlMXgPU-/) · [L34](https://www.instagram.com/p/DhmOoatAJDl/) · [L35](https://www.instagram.com/p/DhmOqoGAHMM/) · 3강 24장 게시 완료.
+
 Instagram · [L30](https://www.instagram.com/p/DhmNfWjAA8t/) · [L31](https://www.instagram.com/p/DhmNiBtgAHT/) · [L32](https://www.instagram.com/p/DhmNlkigOAe/) · 3강 24장 게시 완료.
 
 Instagram · [L27](https://www.instagram.com/p/DhmMOopgC-Q/) · [L28](https://www.instagram.com/p/DhmMSCIANEw/) · [L29](https://www.instagram.com/p/DhmMUtAgCgw/) · 3강 24장 게시 완료.
@@ -36,7 +38,7 @@ Instagram · [L09](https://www.instagram.com/p/DhlWfcZm1xl/) · [L10](https://ww
 - [L07 무한극한과 무한대극한](https://www.instagram.com/p/DhGwWspmx6H/) · [카드 8장](instagram/exports/L07/preview.jpg) · [한영 캡션](instagram/publishing/L07-caption.txt)
 - [L08 중간값정리](https://www.instagram.com/p/DhGwc_Pm9Ck/) · [카드 8장](instagram/exports/L08/preview.jpg) · [한영 캡션](instagram/publishing/L08-caption.txt)
 
-다음 미게시 강의는 L33 절대극값입니다. 20주 편성표는 상대 주차를 유지하며 자동 게시는 설정하지 않았습니다.
+다음 미게시 강의는 L36 최적화입니다. 20주 편성표는 상대 주차를 유지하며 자동 게시는 설정하지 않았습니다.
 
 HTML 갤러리는 저장소를 복제한 뒤 `python -m http.server 8000`을 실행하고 `http://localhost:8000/instagram/exports/`에서 열 수 있습니다. GitHub에서는 위 목록의 이미지 링크를 사용하세요.
 
