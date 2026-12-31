@@ -1,0 +1,27 @@
+AP Calculus AB • L55
+Inflow outflow and net change
+
+A tank’s final amount equals its initial amount plus accumulated net flow.
+Integrating a rate gives change; adding the initial amount gives the actual amount.
+
+1. Subtract outflow from inflow before integrating.
+2. The tank gains a net 4 liters.
+3. The final volume includes the original 10 liters.
+
+AP Calculus AB • 55강
+유입 유출 순변화
+
+탱크의 최종량은 초기량에 순유입량을 누적하여 더한 값입니다.
+변화율을 적분하면 변화량이며 초기량을 더해야 실제 양이 됩니다.
+
+1. 적분 전에 유입량에서 유출량을 뺍니다.
+2. 탱크는 순수하게 4리터를 얻습니다.
+3. 최종 부피에는 처음의 10리터가 포함됩니다.
+
+Try card 8 first · 8번 카드를 먼저 풀어보세요
+
+5 L. The net rate is −1 L/min, so the net change is −3 L and 8−3=5.
+5L입니다. 순변화율은 −1 L/min이므로 변화량 −3L를 초기 8L에 더합니다.
+
+Logos Crest Math Academy | Suwanee, GA
+#APCalculusAB #SuwaneeMath #미적분

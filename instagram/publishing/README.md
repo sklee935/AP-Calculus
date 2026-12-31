@@ -1,5 +1,9 @@
 # Manual publication log / 수동 게시 기록
 
+Instagram accepted lessons L33–L48. Sharing L49 returned “User restricted from uploading, please try later.” L49–L60 are prepared. Resume at L49 when Instagram accepts uploads again. The prepared captions are in the publication log directory and the card PNGs and bilingual alt texts are in the lesson export directories.
+
+Instagram · [L36](https://www.instagram.com/p/DhmOytSAKnl/) · [L37](https://www.instagram.com/p/DhmO1k7gA8j/) · [L38](https://www.instagram.com/p/DhmO4SGAJSf/) · [L39](https://www.instagram.com/p/DhmO6bJgC_Y/) · [L40](https://www.instagram.com/p/DhmO9kdgJYp/) · [L41](https://www.instagram.com/p/DhmO_fGgDtO/) · [L42](https://www.instagram.com/p/DhmPCJaAO-8/) · [L43](https://www.instagram.com/p/DhmPFDcgGrU/) · [L44](https://www.instagram.com/p/DhmPHFigFSb/) · [L45](https://www.instagram.com/p/DhmPJOeACce/) · [L46](https://www.instagram.com/p/DhmPLpAgM7O/) · [L47](https://www.instagram.com/p/DhmPNvWgGWI/) · [L48](https://www.instagram.com/p/DhmPQ4fAJSO/) · 13강 104장 게시 완료.
+
 Instagram · [L33](https://www.instagram.com/p/DhmOlMXgPU-/) · [L34](https://www.instagram.com/p/DhmOoatAJDl/) · [L35](https://www.instagram.com/p/DhmOqoGAHMM/) · 3강 24장 게시 완료.
 
 Instagram · [L30](https://www.instagram.com/p/DhmNfWjAA8t/) · [L31](https://www.instagram.com/p/DhmNiBtgAHT/) · [L32](https://www.instagram.com/p/DhmNlkigOAe/) · 3강 24장 게시 완료.
@@ -49,5 +53,5 @@ Instagram confirmed each post and showed counts of six, seven and eight. Each li
 
 - `../lessons/Lxx.json` remains the editable teaching-script and answer authority. `Lxx-caption.txt` records the published branded caption, not a competing math source. If a lesson changes, update the generated assets and explicitly record any later post correction.
 - `Lxx-post.json` records actual publication status, public URL and selected city. All asset paths are relative to that manifest's directory.
-- All requested posts are complete. L36–L60 remain unpublished. Additional posting, editing, cross-posting or dated scheduling requires a separate request.
+- All requested posts are complete. L49–L60 remain unpublished. Additional posting, editing, cross-posting or dated scheduling requires a separate request.
 - The 20-week course schedule remains relative. There is no posting daemon, login token or account password in this repository.

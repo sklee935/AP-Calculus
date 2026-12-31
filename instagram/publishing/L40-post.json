@@ -1,0 +1,13 @@
+{
+  "lesson_id": "L40",
+  "status": "published",
+  "account": "logoscrest.math",
+  "post_url": "https://www.instagram.com/p/DhmO9kdgJYp/",
+  "carousel_count": 8,
+  "aspect_ratio": "4:5",
+  "location_selected": "Suwanee, Georgia",
+  "facebook_crosspost": false,
+  "caption_file": "L40-caption.txt",
+  "alt_text_file": "../exports/L40/alt-text.json",
+  "alt_text_join": " | "
+}
