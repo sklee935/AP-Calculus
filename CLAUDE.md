@@ -1,5 +1,7 @@
 # Claude Code and other tools
 
+Instagram · [L27](https://www.instagram.com/p/DhmMOopgC-Q/) · [L28](https://www.instagram.com/p/DhmMSCIANEw/) · [L29](https://www.instagram.com/p/DhmMUtAgCgw/) · 3강 24장 게시 완료.
+
 Instagram · [L24](https://www.instagram.com/p/DhmLkaTAFlc/) · [L25](https://www.instagram.com/p/DhmLnEzgC11/) · [L26](https://www.instagram.com/p/DhmLp39gAik/) · 3강 24장 게시 완료.
 
 Instagram · [L21](https://www.instagram.com/p/DhmKHvTgEcu/) · [L22](https://www.instagram.com/p/DhmKKlHAHeC/) · [L23](https://www.instagram.com/p/DhmKNOigK7T/) · 3강 24장 게시 완료.
@@ -18,4 +20,4 @@ Repository: https://github.com/sklee935/AP-Calculus
 
 The AB course contains 60 completed bilingual lessons and 480 cards. Edit `instagram/lessons/Lxx.json`; use the root README commands to build and validate. Textbook answers originate in `ap-calculus-ab/scripts/` Python, while `content/question_bank.json` is generated publication data. Do not edit the textbook and card answers as independent authorities.
 
-Keep conditions, units, both languages, licensed fonts and 1080×1350/80px/40px layout rules. Update the handoff and actual QA record, then commit and push verified changes to main without force pushing. All 64 Unit 1 cards were published to @logoscrest.math with the Suwanee, Georgia tag. L01–L04 went live on 2026-11-08 and L05–L08 on 2026-12-18. The latest request is complete. L27 is the next unpublished lesson. Additional posting or scheduling requires a separate request. See the [handoff](docs/HANDOFF.md), [publication log](instagram/publishing/README.md) and [brand assets](branding/logos-crest/README.md). The 20-week schedule remains relative. BC content is a future extension.
+Keep conditions, units, both languages, licensed fonts and 1080×1350/80px/40px layout rules. Update the handoff and actual QA record, then commit and push verified changes to main without force pushing. All 64 Unit 1 cards were published to @logoscrest.math with the Suwanee, Georgia tag. L01–L04 went live on 2026-11-08 and L05–L08 on 2026-12-18. The latest request is complete. L30 is the next unpublished lesson. Additional posting or scheduling requires a separate request. See the [handoff](docs/HANDOFF.md), [publication log](instagram/publishing/README.md) and [brand assets](branding/logos-crest/README.md). The 20-week schedule remains relative. BC content is a future extension.

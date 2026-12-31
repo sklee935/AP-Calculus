@@ -1,5 +1,7 @@
 # Manual publication log / 수동 게시 기록
 
+Instagram · [L27](https://www.instagram.com/p/DhmMOopgC-Q/) · [L28](https://www.instagram.com/p/DhmMSCIANEw/) · [L29](https://www.instagram.com/p/DhmMUtAgCgw/) · 3강 24장 게시 완료.
+
 Instagram · [L24](https://www.instagram.com/p/DhmLkaTAFlc/) · [L25](https://www.instagram.com/p/DhmLnEzgC11/) · [L26](https://www.instagram.com/p/DhmLp39gAik/) · 3강 24장 게시 완료.
 
 Instagram · [L21](https://www.instagram.com/p/DhmKHvTgEcu/) · [L22](https://www.instagram.com/p/DhmKKlHAHeC/) · [L23](https://www.instagram.com/p/DhmKNOigK7T/) · 3강 24장 게시 완료.
@@ -43,5 +45,5 @@ Instagram confirmed each post and showed counts of six, seven and eight. Each li
 
 - `../lessons/Lxx.json` remains the editable teaching-script and answer authority. `Lxx-caption.txt` records the published branded caption, not a competing math source. If a lesson changes, update the generated assets and explicitly record any later post correction.
 - `Lxx-post.json` records actual publication status, public URL and selected city. All asset paths are relative to that manifest's directory.
-- All requested posts are complete. L27–L60 remain unpublished. Additional posting, editing, cross-posting or dated scheduling requires a separate request.
+- All requested posts are complete. L30–L60 remain unpublished. Additional posting, editing, cross-posting or dated scheduling requires a separate request.
 - The 20-week course schedule remains relative. There is no posting daemon, login token or account password in this repository.
