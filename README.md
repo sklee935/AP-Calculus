@@ -1,8 +1,8 @@
 # AP Calculus AB Bilingual Teaching Studio
 
-Instagram · [L49](https://www.instagram.com/p/DhnSyPOm80u/) · [L50](https://www.instagram.com/p/DhnS1lCG1Rj/) · [L51](https://www.instagram.com/p/DhnS3TKmwOV/) · [L52](https://www.instagram.com/p/DhnS53Cm6ae/) · [L53](https://www.instagram.com/p/DhnS9KIGzl6/) · [L54](https://www.instagram.com/p/DhnS_HaG5Hd/) · [L55](https://www.instagram.com/p/DhnTBoim3hJ/) · [L56](https://www.instagram.com/p/DhnTEJqmxiq/) · [L57](https://www.instagram.com/p/DhnTG05m1hI/) · [L58](https://www.instagram.com/p/DhnTIkHG-iP/) · 10강 80장 게시 완료.
+AP Calculus AB 60강, 한영 카드 480장 게시 완료. 마지막 두 강의는 [L59](https://www.instagram.com/p/Dhov7gbgPwC/) · [L60](https://www.instagram.com/p/Dhov-ADgMyo/).
 
-Instagram accepted L49–L58. Sharing L59 returned “User restricted from uploading, please try later.” L59 and L60 are prepared with eight PNGs and bilingual captions and alt text. Resume at L59 when uploads are available.
+Instagram · [L49](https://www.instagram.com/p/DhnSyPOm80u/) · [L50](https://www.instagram.com/p/DhnS1lCG1Rj/) · [L51](https://www.instagram.com/p/DhnS3TKmwOV/) · [L52](https://www.instagram.com/p/DhnS53Cm6ae/) · [L53](https://www.instagram.com/p/DhnS9KIGzl6/) · [L54](https://www.instagram.com/p/DhnS_HaG5Hd/) · [L55](https://www.instagram.com/p/DhnTBoim3hJ/) · [L56](https://www.instagram.com/p/DhnTEJqmxiq/) · [L57](https://www.instagram.com/p/DhnTG05m1hI/) · [L58](https://www.instagram.com/p/DhnTIkHG-iP/) · 10강 80장 게시 완료.
 
 Instagram · [L36](https://www.instagram.com/p/DhmOytSAKnl/) · [L37](https://www.instagram.com/p/DhmO1k7gA8j/) · [L38](https://www.instagram.com/p/DhmO4SGAJSf/) · [L39](https://www.instagram.com/p/DhmO6bJgC_Y/) · [L40](https://www.instagram.com/p/DhmO9kdgJYp/) · [L41](https://www.instagram.com/p/DhmO_fGgDtO/) · [L42](https://www.instagram.com/p/DhmPCJaAO-8/) · [L43](https://www.instagram.com/p/DhmPFDcgGrU/) · [L44](https://www.instagram.com/p/DhmPHFigFSb/) · [L45](https://www.instagram.com/p/DhmPJOeACce/) · [L46](https://www.instagram.com/p/DhmPLpAgM7O/) · [L47](https://www.instagram.com/p/DhmPNvWgGWI/) · [L48](https://www.instagram.com/p/DhmPQ4fAJSO/) · 13강 104장 게시 완료.
 
@@ -44,7 +44,7 @@ Instagram · [L09](https://www.instagram.com/p/DhlWfcZm1xl/) · [L10](https://ww
 - [L07 무한극한과 무한대극한](https://www.instagram.com/p/DhGwWspmx6H/) · [카드 8장](instagram/exports/L07/preview.jpg) · [한영 캡션](instagram/publishing/L07-caption.txt)
 - [L08 중간값정리](https://www.instagram.com/p/DhGwc_Pm9Ck/) · [카드 8장](instagram/exports/L08/preview.jpg) · [한영 캡션](instagram/publishing/L08-caption.txt)
 
-다음 미게시 강의는 L59 원판법입니다. 20주 편성표는 상대 주차를 유지하며 자동 게시는 설정하지 않았습니다.
+60강 전체가 게시됐습니다. 20주 편성표는 상대 주차를 유지하며 자동 게시는 설정하지 않았습니다.
 
 HTML 갤러리는 저장소를 복제한 뒤 `python -m http.server 8000`을 실행하고 `http://localhost:8000/instagram/exports/`에서 열 수 있습니다. GitHub에서는 위 목록의 이미지 링크를 사용하세요.
 

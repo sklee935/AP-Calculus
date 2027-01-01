@@ -1,8 +1,8 @@
 # Manual publication log / 수동 게시 기록
 
-Instagram · [L49](https://www.instagram.com/p/DhnSyPOm80u/) · [L50](https://www.instagram.com/p/DhnS1lCG1Rj/) · [L51](https://www.instagram.com/p/DhnS3TKmwOV/) · [L52](https://www.instagram.com/p/DhnS53Cm6ae/) · [L53](https://www.instagram.com/p/DhnS9KIGzl6/) · [L54](https://www.instagram.com/p/DhnS_HaG5Hd/) · [L55](https://www.instagram.com/p/DhnTBoim3hJ/) · [L56](https://www.instagram.com/p/DhnTEJqmxiq/) · [L57](https://www.instagram.com/p/DhnTG05m1hI/) · [L58](https://www.instagram.com/p/DhnTIkHG-iP/) · 10강 80장 게시 완료.
+AP Calculus AB 60강, 한영 카드 480장 게시 완료. 마지막 두 강의는 [L59](https://www.instagram.com/p/Dhov7gbgPwC/) · [L60](https://www.instagram.com/p/Dhov-ADgMyo/).
 
-Instagram accepted L49–L58. Sharing L59 returned “User restricted from uploading, please try later.” L59 and L60 are prepared with eight PNGs and bilingual captions and alt text. Resume at L59 when uploads are available.
+Instagram · [L49](https://www.instagram.com/p/DhnSyPOm80u/) · [L50](https://www.instagram.com/p/DhnS1lCG1Rj/) · [L51](https://www.instagram.com/p/DhnS3TKmwOV/) · [L52](https://www.instagram.com/p/DhnS53Cm6ae/) · [L53](https://www.instagram.com/p/DhnS9KIGzl6/) · [L54](https://www.instagram.com/p/DhnS_HaG5Hd/) · [L55](https://www.instagram.com/p/DhnTBoim3hJ/) · [L56](https://www.instagram.com/p/DhnTEJqmxiq/) · [L57](https://www.instagram.com/p/DhnTG05m1hI/) · [L58](https://www.instagram.com/p/DhnTIkHG-iP/) · 10강 80장 게시 완료.
 
 Instagram · [L36](https://www.instagram.com/p/DhmOytSAKnl/) · [L37](https://www.instagram.com/p/DhmO1k7gA8j/) · [L38](https://www.instagram.com/p/DhmO4SGAJSf/) · [L39](https://www.instagram.com/p/DhmO6bJgC_Y/) · [L40](https://www.instagram.com/p/DhmO9kdgJYp/) · [L41](https://www.instagram.com/p/DhmO_fGgDtO/) · [L42](https://www.instagram.com/p/DhmPCJaAO-8/) · [L43](https://www.instagram.com/p/DhmPFDcgGrU/) · [L44](https://www.instagram.com/p/DhmPHFigFSb/) · [L45](https://www.instagram.com/p/DhmPJOeACce/) · [L46](https://www.instagram.com/p/DhmPLpAgM7O/) · [L47](https://www.instagram.com/p/DhmPNvWgGWI/) · [L48](https://www.instagram.com/p/DhmPQ4fAJSO/) · 13강 104장 게시 완료.
 
@@ -55,5 +55,5 @@ Instagram confirmed each post and showed counts of six, seven and eight. Each li
 
 - `../lessons/Lxx.json` remains the editable teaching-script and answer authority. `Lxx-caption.txt` records the published branded caption, not a competing math source. If a lesson changes, update the generated assets and explicitly record any later post correction.
 - `Lxx-post.json` records actual publication status, public URL and selected city. All asset paths are relative to that manifest's directory.
-- All requested posts are complete. L59–L60 remain unpublished. Additional posting, editing, cross-posting or dated scheduling requires a separate request.
+- All requested posts are complete. All 60 lessons are published. Additional posting, editing, cross-posting or dated scheduling requires a separate request.
 - The 20-week course schedule remains relative. There is no posting daemon, login token or account password in this repository.
